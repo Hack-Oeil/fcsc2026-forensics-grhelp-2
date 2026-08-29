@@ -1,4 +1,4 @@
-# FCSC 2025 Grhelp - Exfiltration
+# FCSC 2026 Grhelp - Exfiltration
 
 L’attaquant aurait finalement réalisé une exfiltration sur la machine backupfiler. Pouvez-vous identifier :
 
